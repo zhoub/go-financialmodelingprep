@@ -5853,8 +5853,9 @@ components:
           type: string
           example: "USD"
         holdingsCount:
-          type: integer
-          example: 503
+          type: number
+          format: double
+          example: 95.41
         updatedAt:
           type: string
           format: date-time
